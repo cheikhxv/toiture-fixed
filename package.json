@@ -1,0 +1,12 @@
+{
+  "name": "belgian-roof-pro",
+  "version": "1.0.0",
+  "description": "Belgian Roof Pro - Professional Roofing Services",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "python3 -m http.server 3000"
+  },
+  "keywords": ["roofing", "toiture", "brussels"],
+  "author": "",
+  "license": "MIT"
+}
